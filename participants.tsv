@@ -1,0 +1,60 @@
+participant_id	Sex	Valid	Age	CH_exclude	CH_Red	Category	Cartoon_fixed	Cartoon_chosen	AQ	AQ_S	AQ_C	AQ_A	AQ_D	AQ_I
+sub-A01	F	1	29	3,4	n/a	adult	Re Leone	La spada nella roccia	11.0	0.0	1.0	7.0	1.0	2.0
+sub-A02	F	1	36	n/a	n/a	adult	Superchicche	Aristogatti	17.0	0.0	0.0	6.0	9.0	2.0
+sub-A03	M	1	35	n/a	n/a	adult	Kung Fu Panda	Aladdin	17.0	3.0	3.0	5.0	0.0	6.0
+sub-A04	F	1	28	17,21	n/a	adult	Peppa Pig	Simpsons	3.0	0.0	0.0	1.0	1.0	1.0
+sub-A05	F	1	25	17,21	n/a	adult	Re Leone	Ca101	19.0	4.0	1.0	7.0	6.0	1.0
+sub-A06	F	1	35	n/a	n/a	adult	Superchicche	Simpsons	15.0	4.0	2.0	4.0	5.0	0.0
+sub-A07	F	1	29	n/a	n/a	adult	Peppa Pig	Ca101	11.0	0.0	2.0	5.0	3.0	1.0
+sub-A08	F	1	30	n/a	n/a	adult	Kung Fu Panda	Wall-E	13.0	0.0	2.0	4.0	5.0	2.0
+sub-A09	F	1	29	17,12,13,14,16,21,22	n/a	adult	Re Leone	La spada nella roccia	7.0	1.0	1.0	3.0	2.0	0.0
+sub-A10	M	1	29	n/a	n/a	adult	Superchicche	Aladdin	12.0	1.0	1.0	5.0	4.0	1.0
+sub-A11	M	1	27	n/a	n/a	adult	Peppa Pig	Ca101	17.0	2.0	3.0	5.0	4.0	3.0
+sub-A12	F	1	30	10,11,9,6	n/a	adult	Kung Fu Panda	Inside out	9.0	1.0	2.0	2.0	3.0	1.0
+sub-A13	M	1	29	n/a	n/a	adult	Re Leone	Wall-E	14.0	1.0	3.0	6.0	2.0	2.0
+sub-A14	M	1	36	n/a	n/a	adult	Superchicche	Ca101	19.0	2.0	2.0	5.0	7.0	3.0
+sub-A15	M	1	36	n/a	n/a	adult	Peppa Pig	Aladdin	16.0	4.0	1.0	4.0	5.0	2.0
+sub-A16	F	1	29	n/a	n/a	adult	Kung Fu Panda	Bianca e Bernie	22.0	1.0	3.0	9.0	7.0	2.0
+sub-A17	F	1	28	n/a	n/a	adult	Re Leone	Ca101	7.0	1.0	0.0	2.0	1.0	3.0
+sub-A18	F	1	29	n/a	n/a	adult	Superchicche	Peter Pan	12.0	0.0	1.0	5.0	5.0	1.0
+sub-A19	M	1	34	n/a	n/a	adult	Peppa Pig	Spongebob	19.0	6.0	2.0	5.0	5.0	1.0
+sub-A20	M	1	26	n/a	n/a	adult	Kung Fu Panda	Inside out	10.0	3.0	0.0	5.0	2.0	0.0
+sub-A21	F	1	36	3,22	n/a	adult	Re Leone	Inside out	15.0	1.0	2.0	2.0	7.0	3.0
+sub-A22	M	1	30	n/a	n/a	adult	Re Leone	La spada nella roccia	19.0	1.0	2.0	6.0	4.0	6.0
+sub-A23	F	1	26	n/a	n/a	adult	Superchicche	Wall-E	12.0	0.0	1.0	5.0	6.0	0.0
+sub-A24	M	1	32	n/a	n/a	adult	Kung Fu Panda	Aladdin	7.0	0.0	1.0	5.0	0.0	1.0
+sub-A25	F	1	34	4,12,13	n/a	adult	Re Leone	Bella e bestia	10.0	1.0	1.0	4.0	2.0	2.0
+sub-A26	F	1	29	n/a	n/a	adult	Superchicche	Aristogatti	32.0	6.0	5.0	8.0	9.0	4.0
+sub-A27	M	1	31	n/a	n/a	adult	Kung Fu Panda	Simpsons	32.0	10.0	6.0	6.0	2.0	8.0
+sub-A28	F	1	39	n/a	n/a	adult	Peppa Pig	Lady oscar	21.0	2.0	4.0	4.0	8.0	3.0
+sub-A29	M	1	29	13,16,3,7	n/a	adult	Re Leone	Simpsons	6.0	0.0	0.0	2.0	2.0	2.0
+sub-A30	M	1	29	n/a	n/a	adult	Superchicche	La spada nella roccia	17.0	3.0	2.0	5.0	6.0	1.0
+sub-A31	M	1	36	n/a	n/a	adult	Peppa Pig	La spada nella roccia	12.0	0.0	0.0	6.0	4.0	2.0
+sub-A33	M	1	27	n/a	n/a	adult	Superchicche	Aristogatti	12.0	1.0	2.0	5.0	2.0	2.0
+sub-A34	M	1	40	6,7,12,1,3,4,20,22,18	n/a	adult	Peppa Pig	Simpsons	13.0	2.0	3.0	1.0	6.0	1.0
+sub-A35	F	1	31	22	n/a	adult	Kung Fu Panda	La spada nella roccia	15.0	1.0	1.0	4.0	4.0	5.0
+sub-A36	M	1	27	n/a	n/a	adult	Re Leone	Frozen	19.0	6.0	2.0	4.0	7.0	0.0
+sub-A37	M	1	30	n/a	n/a	adult	Superchicche	Wall-E	14.0	5.0	1.0	3.0	4.0	1.0
+sub-A38	M	1	25	n/a	n/a	adult	Peppa Pig	Wall-E	29.0	6.0	8.0	6.0	7.0	2.0
+sub-A39	M	1	31	n/a	n/a	adult	Kung Fu Panda	Inside out	10.0	0.0	1.0	5.0	3.0	1.0
+sub-A40	M	1	38	n/a	n/a	adult	Re Leone	La spada nella roccia	25.0	2.0	4.0	6.0	8.0	5.0
+sub-A41	F	1	33	n/a	n/a	adult	Superchicche	Bella e bestia	13.0	0.0	0.0	3.0	10.0	0.0
+sub-B01	M	1	5	4	n/a	child	n/a	n/a	21.0	1.0	4.0	7.0	5.0	4.0
+sub-B02	M	1	5	n/a	n/a	child	n/a	n/a	32.0	6.0	7.0	3.0	10.0	6.0
+sub-B03	M	1	13	2	n/a	child	n/a	n/a	26.0	6.0	3.0	4.0	7.0	6.0
+sub-B04	M	1	12	2	n/a	child	n/a	n/a	44.0	8.0	8.0	11.0	13.0	4.0
+sub-B05	M	1	12	4	n/a	child	n/a	n/a	25.0	1.0	4.0	10.0	0.0	10.0
+sub-B06	F	1	6	22	21,22	child	n/a	n/a	17.0	1.0	1.0	4.0	8.0	3.0
+sub-B07	M	1	7	n/a	n/a	child	n/a	n/a	24.0	2.0	4.0	1.0	12.0	5.0
+sub-B08	F	1	4	3,13,14	n/a	child	n/a	n/a	38.0	6.0	11.0	7.0	11.0	3.0
+sub-B09	M	1	4	n/a	n/a	child	n/a	n/a	42.0	1.0	11.0	11.0	13.0	6.0
+sub-B10	M	1	4	4	n/a	child	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+sub-B11	F	1	9	3	n/a	child	n/a	n/a	28.0	2.0	6.0	3.0	13.0	4.0
+sub-B12	M	1	8	4	n/a	child	n/a	n/a	26.0	4.0	5.0	5.0	4.0	8.0
+sub-B13	M	1	4	n/a	n/a	child	n/a	n/a	44.0	11.0	9.0	8.0	9.0	7.0
+sub-B14	M	1	6	4,14	n/a	child	n/a	n/a	36.0	5.0	2.0	3.0	19.0	7.0
+sub-B15	M	1	7	n/a	n/a	child	n/a	n/a	49.0	12.0	8.0	10.0	9.0	10.0
+sub-B16	F	1	10	n/a	n/a	child	n/a	n/a	48.0	9.0	9.0	10.0	10.0	10.0
+sub-B17	M	1	10	1,5,6,22	n/a	child	n/a	n/a	40.0	9.0	5.0	7.0	13.0	6.0
+sub-B18	F	1	4	13,14,15,17,18,22	n/a	child	n/a	n/a	19.0	2.0	3.0	5.0	6.0	3.0
+sub-B19	M	1	7	3	n/a	child	n/a	n/a	19.0	2.0	3.0	5.0	6.0	3.0

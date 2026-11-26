@@ -1,0 +1,32 @@
+{
+  "Name": "Functional near-infrared spectroscopy visually evoked measurements and Autism Questionnaire score in adults and children",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Raffaele Mazziotti",
+    "Elena Scaffei",
+    "Eugenia Conti",
+    "Viviana Marchi",
+    "Riccardo Rizzi",
+    "Giovanni Cioni",
+    "Roberta Battini",
+    "Laura Baroncelli"
+  ],
+  "EthicsApprovals": [
+    "Experimental procedures on children were authorized by the Regional Pediatrics Ethics Board (Comitato Etico Pediatrico Regionale-Azienda Ospedaliero-Universitaria Meyer-Firenze, Italy; authorization number 201/2019) and were performed according to the declaration of Helsinki. (europepmc:PMC8826368 (doi:10.1038/s41398-022-01820-5))"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/records/5101912",
+    "https://doi.org/10.1038/s41398-022-01820-5",
+    "https://doi.org/10.1117/1.nph.9.2.025003"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/5101912",
+      "DOI": "doi:10.5281/zenodo.5101911"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

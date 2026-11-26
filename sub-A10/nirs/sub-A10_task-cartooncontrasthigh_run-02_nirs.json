@@ -1,0 +1,11 @@
+{
+  "TaskName": "cartooncontrasthigh",
+  "SamplingFrequency": 10.2041,
+  "NIRSChannelCount": 44,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 7,
+  "RecordingDuration": 22.02,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 22,
+  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array"
+}
