@@ -1,0 +1,132 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Raffaele Mazziotti": {
+      "orcid": "0000-0001-5344-5079",
+      "affiliations": [
+        {
+          "name": "Department of Neuroscience, Psychology, Drug Research and Child Health NEUROFARBA, University of Florence, I-50135, Florence, Italy"
+        }
+      ]
+    },
+    "Elena Scaffei": {},
+    "Eugenia Conti": {
+      "orcid": "0000-0002-1418-0765",
+      "affiliations": [
+        {
+          "name": "Department of Developmental Neuroscience, IRCCS Stella Maris Foundation, I-56128, Pisa, Italy"
+        }
+      ]
+    },
+    "Viviana Marchi": {
+      "orcid": "0000-0003-0900-5206",
+      "affiliations": [
+        {
+          "name": "Department of Developmental Neuroscience, IRCCS Stella Maris Foundation, I-56128, Pisa, Italy"
+        }
+      ]
+    },
+    "Riccardo Rizzi": {
+      "orcid": "0000-0001-7446-6688",
+      "affiliations": [
+        {
+          "name": "Department of Developmental Neuroscience, IRCCS Stella Maris Foundation, I-56128, Pisa, Italy"
+        }
+      ]
+    },
+    "Giovanni Cioni": {
+      "orcid": "0000-0002-6526-5566",
+      "affiliations": [
+        {
+          "name": "Department of Developmental Neuroscience, IRCCS Stella Maris Foundation, I-56128, Pisa, Italy"
+        }
+      ]
+    },
+    "Roberta Battini": {
+      "orcid": "0000-0002-6306-7224",
+      "affiliations": [
+        {
+          "name": "Department of Developmental Neuroscience, IRCCS Stella Maris Foundation, I-56128, Pisa, Italy"
+        }
+      ]
+    },
+    "Laura Baroncelli": {
+      "orcid": "0000-0001-6739-2860",
+      "affiliations": [
+        {
+          "name": "Institute of Neuroscience, National Research Council (CNR), I-56124, Pisa, Italy"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.5101911",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41398-022-01820-5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1117/1.nph.9.2.025003",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000986",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000986",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Functional near-infrared spectroscopy visually evoked measurements and Autism Questionnaire score in adults and children",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "150 MB (445 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of visually evoked hemodynamic responses in the visual cortex of adults and children, together with Autism Quotient questionnaire scores. It supports investigation of the relationship between visual cortex hemodynamic response amplitude and autistic traits in typically developing children. Data are organized in BIDS format.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "visual cortex"
+    },
+    {
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+    },
+    {
+      "term": "visual evoked response"
+    },
+    {
+      "term": "hemodynamic response"
+    },
+    {
+      "term": "children"
+    }
+  ],
+  "source_hash": "bfec2e270eda4671f39bfcc4ac3a6f6c7a80c12d20eec1504ed6e73dfc2df33b"
+}
