@@ -1,9 +1,9 @@
 {
   "Name": "Functional near-infrared spectroscopy visually evoked measurements and Autism Questionnaire score in adults and children",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "Authors": [
     "Raffaele Mazziotti",
     "Elena Scaffei",
@@ -28,5 +28,15 @@
       "DOI": "doi:10.5281/zenodo.5101911"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Original authors' processing",
+      "Description": "\"artifact-free visually-evoked transients HDF data, exported from Homer 3 (https://github.com/BUNPC/Homer3) in '.txt' format\" (Zenodo record 5101912)."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling."
+    }
+  ]
 }

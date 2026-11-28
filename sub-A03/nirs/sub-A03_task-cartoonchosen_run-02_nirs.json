@@ -5,7 +5,8 @@
   "NIRSSourceOptodeCount": 8,
   "NIRSDetectorOptodeCount": 7,
   "RecordingDuration": 22.02,
-  "RecordingType": "continuous",
+  "RecordingType": "epoched",
   "MiscChannelCount": 22,
-  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array"
+  "SamplingFrequencyNote": "SamplingFrequency is 1 / median sample interval: the time vector is not exactly regular; the exact sample times are in the SNIRF time array",
+  "EpochLength": 22.02
 }
