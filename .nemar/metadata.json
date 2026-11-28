@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional near-infrared spectroscopy visually evoked measurements and Autism Questionnaire score in adults and children",
-  "description": "This derivative dataset contains block-averaged visually evoked haemodynamic responses (HbO, HbR, HbT) recorded with functional near-infrared spectroscopy over the visual cortex of adults and children. Responses are provided for several visual stimulation conditions, including cartoons at different contrast levels and a radial checkerboard, for 59 participants, together with Autism Questionnaire scores. The data are a SNIRF/BIDS conversion of the authors' processed Homer 3 export, and the raw continuous recordings are not included.",
+  "description": "This derivative dataset provides block-averaged visually evoked haemodynamic responses (HbO, HbR and HbT concentration changes) measured with functional near-infrared spectroscopy in the visual cortex of adults and children, together with Autism Questionnaire scores. Data from 59 participants cover several visual stimulation conditions, including cartoon stimuli at different contrasts and a radial checkerboard. The files are a SNIRF/BIDS conversion of processed Homer 3 exports from a Zenodo record, with no further filtering or rescaling.",
+  "methods_description": "Visually evoked fNIRS responses were recorded for several stimulation conditions, and artifact-free transients were block-averaged and exported from Homer 3 as text files with baseline and stimulus events. For this release the exports were converted to SNIRF (processed data type 99999) with BIDS sidecars, with no filtering, averaging, baseline correction or rescaling. Each averaged response lasts 17.105-22.02 s and is sampled at 10.2041 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -74,9 +75,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Autistic Disorder",
+      "term": "Autism Spectrum Disorder",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001321"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
       "term": "visual evoked response"
@@ -85,9 +86,7 @@
       "term": "hemodynamic response"
     },
     {
-      "term": "Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
+      "term": "Autism Questionnaire"
     }
   ],
   "related_identifiers": [
@@ -131,6 +130,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Artifact-free visually evoked transients were processed and exported by the original authors from Homer 3 as text files, one per participant and stimulation condition. Each file contains the averaged response with baseline and stimulus events. For this release they were converted to SNIRF with BIDS sidecars, without filtering, averaging, baseline correction or rescaling.",
-  "source_hash": "a55c1b6a4622193bd877ba969cd5191eb3adba8eb8810e457a121cc8c76c4a82"
+  "source_hash": "592e0f2891c452d921073bbe9955c5a0ceee50793c2f628f606cbe1d1d408449"
 }
