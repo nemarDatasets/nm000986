@@ -24,3 +24,8 @@ Format conversion only: the authors' processed export was written to SNIRF (proc
 
 ## Ethics
 Experimental procedures on children were authorized by the Regional Pediatrics Ethics Board (Comitato Etico Pediatrico Regionale-Azienda Ospedaliero-Universitaria Meyer-Firenze, Italy; authorization number 201/2019) and were performed according to the declaration of Helsinki. (europepmc:PMC8826368 (doi:10.1038/s41398-022-01820-5))
+## SNIRF container notes
+- `/nirs/probe/wavelengths` holds `[0, 0]`. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example `mne.io.read_raw_snirf`) require the field before they open a file of concentrations.
+- HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. HbT is in a second data block of the same file (`/nirs/data2`) with the same time vector, because MNE-Python has no channel type for it and reads `/nirs/data1` only. No value was changed.
+- Optode positions are not given by the source and are stored as NaN in the SNIRF probe.
+- All 444 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
