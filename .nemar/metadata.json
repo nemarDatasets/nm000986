@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Functional near-infrared spectroscopy visually evoked measurements and Autism Questionnaire score in adults and children",
-  "description": "This derivative dataset provides block-averaged visually evoked haemodynamic responses (HbO, HbR and HbT concentration changes) measured with functional near-infrared spectroscopy in the visual cortex of adults and children, together with Autism Questionnaire scores. Data from 59 participants cover several visual stimulation conditions, including cartoon stimuli at different contrasts and a radial checkerboard. The files are a SNIRF/BIDS conversion of processed Homer 3 exports from a Zenodo record, with no further filtering or rescaling.",
-  "methods_description": "Visually evoked fNIRS responses were recorded for several stimulation conditions, and artifact-free transients were block-averaged and exported from Homer 3 as text files with baseline and stimulus events. For this release the exports were converted to SNIRF (processed data type 99999) with BIDS sidecars, with no filtering, averaging, baseline correction or rescaling. Each averaged response lasts 17.105-22.02 s and is sampled at 10.2041 Hz.",
+  "description": "This derivative dataset provides block-averaged visually evoked haemodynamic responses (HbO, HbR, HbT) measured with functional near-infrared spectroscopy in the visual cortex of adults and children, together with Autism Questionnaire scores. It covers 59 participants and several visual stimulation conditions, including cartoon and radial checkerboard stimuli at varying contrast levels. The data are converted to SNIRF with BIDS sidecars from the authors' processed Homer 3 exports.",
+  "methods_description": "Artifact-free visually evoked transients were processed and exported from Homer 3 as text files by the original authors, then converted to SNIRF format with BIDS sidecars. Each file holds one averaged response of about 17-22 s sampled at 10.2 Hz, with stimulus onset marked in the events file. No additional filtering, averaging, baseline correction or rescaling was applied during conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -75,9 +75,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Autism Spectrum Disorder",
+      "term": "Autistic Disorder",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001321"
     },
     {
       "term": "visual evoked response"
@@ -86,7 +86,10 @@
       "term": "hemodynamic response"
     },
     {
-      "term": "Autism Questionnaire"
+      "term": "visual cortex"
+    },
+    {
+      "term": "children and adults"
     }
   ],
   "related_identifiers": [
@@ -122,13 +125,14 @@
     "nirs"
   ],
   "sizes": [
-    "150 MB (445 files)"
+    "264 MB (889 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "592e0f2891c452d921073bbe9955c5a0ceee50793c2f628f606cbe1d1d408449"
+  "source_hash": "9e0ab303f817d8f11c1bbd328e4e005aa3d44f5995adf959a0e18fc133761854"
 }
